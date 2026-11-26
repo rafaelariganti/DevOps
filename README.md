@@ -1,42 +1,46 @@
 # Disciplina de DevOps
 
-Este repositório contém os materiais de estudo, anotações de aula e o centralizador de atividades práticas desenvolvidas na disciplina de **DevOps** da **FATEC Sorocaba**, sob orientação do professor **Deivison Shindi Takatu**.
+Este repositório reúne os materiais de estudo, as anotações de aula e os links das atividades práticas da disciplina de **DevOps** da **FATEC Sorocaba**, com o professor **Deivison Shindi Takatu**.
 
 ---
 
-## Conteúdo do Repositório
+## 📚 Conteúdo do Repositório
 
-* **docs:** Resumos, anotações e conteúdos das aulas.
+* **docs/**: resumos, anotações e conteúdos das aulas.
 
 ---
 
 ## 🔗 Repositórios de Atividades e Projetos
 
-| Descrição / Tipo de Projeto | Repositório |
-| :--- | :--- |
-| **Projeto Final / Grupo** | [ProjetoGrupo-DevOps](https://github.com/Isadora-Correa/ProjetoGrupo-DevOps) |
-| **Deploy Vercel - Atividade 03** | [JogodaVelha-Vercel](https://github.com/rafaelariganti/JogoVelha.git) |
-| **Estudo Comparativo CI CD - Atividade 04** | [Estudo-comparativo-CI-CD](https://github.com/rafaelariganti/EstudoCI-CD.git) |
-| **Pipeline de Integração Contínua - Atividade 05/06** | [ProjetoPipeline](https://github.com/rafaelariganti/ProjetoPipeline.git) |
-| **Testes Automatizados (unitário, integração, performance) - Atividade 07** | [projeto-testes-automatizados](https://github.com/rafaelariganti/projeto-testes-automatizados.git) |
-| **Documentação de Software (README) - Atividade 09** | [Analise-de-Redes-de-Transporte](https://github.com/rafaelariganti/Analise-de-Redes-de-Transporte.git) |
+| Atividade | Descrição | Repositório |
+| :---: | :--- | :--- |
+| 03 | Deploy na Vercel | [JogoVelha](https://github.com/rafaelariganti/JogoVelha) |
+| 04 | Estudo comparativo de CI/CD | [EstudoCI-CD](https://github.com/rafaelariganti/EstudoCI-CD) |
+| 05 / 06 | Pipeline de Integração Contínua | [ProjetoPipeline](https://github.com/rafaelariganti/ProjetoPipeline) |
+| 07 | Testes automatizados (unitário, integração e performance) | [projeto-testes-automatizados](https://github.com/rafaelariganti/projeto-testes-automatizados) |
+| 09 | Documentação de software (README) | [Analise-de-Redes-de-Transporte](https://github.com/rafaelariganti/Analise-de-Redes-de-Transporte) |
+| Projeto em Grupo | Projeto em grupo | [ProjetoGrupo-DevOps](https://github.com/Isadora-Correa/ProjetoGrupo-DevOps) |
+| Projeto Final | Hoink: gerenciador de finanças pessoais (Web e App) | [Hoink](https://github.com/Isadora-Correa/Hoink) |
 
 ---
 
-## Tecnologias e Ferramentas
+## 🛠️ Tecnologias e Ferramentas
 
 | Categoria | Tecnologias / Conceitos |
 | :--- | :--- |
 | **Controle de Versão** | Git, GitHub |
 | **Containerização** | Docker, Docker Compose |
-| **CI/CD** | GitHub Actions |
-| **Infraestrutura** | Cloud / Linux |
+| **CI/CD** | GitHub Actions, GitHub Container Registry |
+| **Deploy** | Vercel |
+| **Testes** | Testes unitários, de integração e de performance |
+| **Infraestrutura** | Cloud, Linux |
 
 ---
 
-## Estrutura de Pastas
+## 📁 Estrutura de Pastas
 
 ```text
 .
-└── docs/               # Anotações e resumos de aula
+├── docs/        # Anotações e resumos de aula
+└── README.md
 ```
